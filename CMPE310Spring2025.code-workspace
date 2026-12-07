@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../../../OneDrive/Desktop/CMPE310Spring2025"
+		},
+		{
+			"name": "is202-team-project",
+			"path": "."
+		}
+	],
+	"settings": {
+		"sshfs.configs": []
+	}
+}
