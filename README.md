@@ -40,3 +40,21 @@ With Docker running, open a terminal in the repository and run:
 - Project manager and contact: Glory Erhabor
 - Team members: Glory Erhabor, Chris, Jared, and Channah
 - Course: IS 202 Systems Analysis Methods, Professor Shiva Sharma
+
+## Deliverable 5 - Deployment
+
+ParkSpace UMBC is deployed as a containerized web application on Render.
+
+- Live application: https://parkspace-umbc.onrender.com/
+- Docker Hub: https://hub.docker.com/r/glorye1/parkspace
+- Deployment pipeline: GitHub Actions, Docker Hub and Render
+
+### Pull the Docker Image
+
+    docker pull glorye1/parkspace:latest
+
+### Testing
+
+The application was successfully tested for parking availability,
+permit filtering, lot details, administrator authentication,
+input validation, availability updates, reporting and lot management.

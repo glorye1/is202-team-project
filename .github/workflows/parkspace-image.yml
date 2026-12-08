@@ -18,8 +18,8 @@ jobs:
       - uses: docker/setup-buildx-action@v3
       - uses: docker/build-push-action@v6
         with:
-          context: .
-          file: ./Dockerfile
+          context: ./parkspace
+          file: ./parkspace/Dockerfile
           push: true
           tags: |
             ${{ secrets.DOCKERHUB_USERNAME }}/parkspace:latest
